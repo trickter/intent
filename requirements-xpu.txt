@@ -1,0 +1,5 @@
+# Install this file before requirements.txt. Keeping the XPU index isolated
+# prevents pip from trying to resolve unrelated packages from PyTorch's index.
+--index-url https://download.pytorch.org/whl/xpu
+torch==2.12.1
+

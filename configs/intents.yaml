@@ -1,0 +1,109 @@
+version: 1
+language: zh-CN
+task: single_label_intent_classification
+unknown_intent: unknown
+precedence:
+  - Specific tool intents take precedence over search_web.
+  - Ambiguous, unsupported, or multi-action requests are unknown.
+intents:
+  search_web:
+    description: Search the public web for general information or current facts.
+    api: web.search
+    positive:
+      - 查一下最近的人工智能新闻
+      - 帮我搜索这家公司
+    negative:
+      - 查上海天气
+      - 计算一百除以四
+    confused_with: [query_weather, query_time, unknown]
+  query_weather:
+    description: Query current weather or a weather forecast for a location.
+    api: weather.query
+    positive:
+      - 上海明天会下雨吗
+      - 北京现在多少度
+    negative:
+      - 搜索天气形成的原理
+    confused_with: [search_web]
+  query_time:
+    description: Query current time, date, timezone, or time conversion.
+    api: time.query
+    positive:
+      - 纽约现在几点
+      - 北京时间下午三点是伦敦几点
+    negative:
+      - 解释相对论中的时间
+    confused_with: [search_web, calculate]
+  calculate:
+    description: Perform arithmetic, unit conversion, or a deterministic calculation.
+    api: calculator.run
+    positive:
+      - 123乘以45等于多少
+      - 10公里是多少米
+    negative:
+      - 写一个计算器程序
+    confused_with: [generate_code, query_time]
+  translate:
+    description: Translate supplied text from one language to another.
+    api: language.translate
+    positive:
+      - 把你好翻译成英文
+      - translate this sentence into Chinese
+    negative:
+      - 英语应该怎么学习
+    confused_with: [rewrite]
+  summarize:
+    description: Condense supplied content while preserving its main points.
+    api: text.summarize
+    positive:
+      - 总结下面这篇文章
+      - 提炼这段会议记录的要点
+    negative:
+      - 把这句话写得更正式
+    confused_with: [rewrite]
+  rewrite:
+    description: Rewrite supplied text for tone, clarity, grammar, or style.
+    api: text.rewrite
+    positive:
+      - 把这段话改得更正式
+      - 帮我润色这个邮件
+    negative:
+      - 总结邮件内容
+    confused_with: [summarize, translate]
+  generate_code:
+    description: Create new source code, scripts, SQL, or configuration.
+    api: code.generate
+    positive:
+      - 写一个 Python 快速排序
+      - 生成查询用户表的 SQL
+    negative:
+      - 解释这段代码为什么报错
+    confused_with: [explain_code, calculate]
+  explain_code:
+    description: Explain, review, diagnose, or debug existing code.
+    api: code.explain
+    positive:
+      - 解释这段 Python 代码
+      - 这个报错是什么原因
+    negative:
+      - 从头写一个网页
+    confused_with: [generate_code]
+  general_chat:
+    description: Ordinary conversation that does not require a specialized tool.
+    api: chat.respond
+    positive:
+      - 你好
+      - 你能做什么
+    negative:
+      - 帮我查今天的新闻
+    confused_with: [unknown]
+  unknown:
+    description: Unsupported, ambiguous, unsafe-to-route, or multi-action input.
+    api: route.fallback
+    positive:
+      - 帮我处理一下
+      - 查天气然后写代码
+    negative:
+      - 上海明天天气如何
+    confused_with: [general_chat, search_web]
+

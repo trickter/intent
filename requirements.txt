@@ -1,0 +1,11 @@
+transformers==5.12.1
+peft==0.19.1
+datasets==5.0.0
+accelerate==1.14.0
+scikit-learn==1.9.0
+evaluate==0.4.6
+PyYAML==6.0.3
+joblib==1.5.3
+numpy==2.4.3
+pytest==9.0.2
+

@@ -1,0 +1,92 @@
+{"id":"demo_0001","text":"帮我查一下最近的人工智能行业新闻","intent":"search_web","group_id":"search_001","source":"human","language":"zh-CN"}
+{"id":"demo_0002","text":"搜索近期 AI 行业有什么新消息","intent":"search_web","group_id":"search_001","source":"human","language":"zh-CN"}
+{"id":"demo_0003","text":"上网找一下这家公司的公开资料","intent":"search_web","group_id":"search_002","source":"human","language":"zh-CN"}
+{"id":"demo_0004","text":"帮我搜索 OpenAI 的公司介绍","intent":"search_web","group_id":"search_002","source":"human","language":"zh-CN"}
+{"id":"demo_0005","text":"查查今年端午节是哪一天","intent":"search_web","group_id":"search_003","source":"human","language":"zh-CN"}
+{"id":"demo_0006","text":"在网上查询端午节的日期","intent":"search_web","group_id":"search_003","source":"human","language":"zh-CN"}
+{"id":"demo_0007","text":"帮我找几篇关于大语言模型的资料","intent":"search_web","group_id":"search_004","source":"human","language":"zh-CN"}
+{"id":"demo_0008","text":"搜索大语言模型相关的入门文章","intent":"search_web","group_id":"search_004","source":"human","language":"zh-CN"}
+{"id":"demo_0009","text":"上海明天会不会下雨","intent":"query_weather","group_id":"weather_001","source":"human","language":"zh-CN"}
+{"id":"demo_0010","text":"查一下明天上海有没有雨","intent":"query_weather","group_id":"weather_001","source":"human","language":"zh-CN"}
+{"id":"demo_0011","text":"北京现在气温是多少","intent":"query_weather","group_id":"weather_002","source":"human","language":"zh-CN"}
+{"id":"demo_0012","text":"北京当前多少度","intent":"query_weather","group_id":"weather_002","source":"human","language":"zh-CN"}
+{"id":"demo_0013","text":"杭州周末天气怎么样","intent":"query_weather","group_id":"weather_003","source":"human","language":"zh-CN"}
+{"id":"demo_0014","text":"看看杭州这个周末的天气预报","intent":"query_weather","group_id":"weather_003","source":"human","language":"zh-CN"}
+{"id":"demo_0015","text":"深圳今天需要带伞吗","intent":"query_weather","group_id":"weather_004","source":"human","language":"zh-CN"}
+{"id":"demo_0016","text":"深圳今天有雨吗","intent":"query_weather","group_id":"weather_004","source":"human","language":"zh-CN"}
+{"id":"demo_0017","text":"纽约现在几点了","intent":"query_time","group_id":"time_001","source":"human","language":"zh-CN"}
+{"id":"demo_0018","text":"请告诉我纽约当前时间","intent":"query_time","group_id":"time_001","source":"human","language":"zh-CN"}
+{"id":"demo_0019","text":"北京时间下午三点是伦敦几点","intent":"query_time","group_id":"time_002","source":"human","language":"zh-CN"}
+{"id":"demo_0020","text":"北京十五点换算成伦敦时间","intent":"query_time","group_id":"time_002","source":"human","language":"zh-CN"}
+{"id":"demo_0021","text":"东京和上海相差几个小时","intent":"query_time","group_id":"time_003","source":"human","language":"zh-CN"}
+{"id":"demo_0022","text":"上海与东京的时差是多少","intent":"query_time","group_id":"time_003","source":"human","language":"zh-CN"}
+{"id":"demo_0023","text":"今天是星期几","intent":"query_time","group_id":"time_004","source":"human","language":"zh-CN"}
+{"id":"demo_0024","text":"告诉我今天周几","intent":"query_time","group_id":"time_004","source":"human","language":"zh-CN"}
+{"id":"demo_0025","text":"123乘以45等于多少","intent":"calculate","group_id":"calc_001","source":"human","language":"zh-CN"}
+{"id":"demo_0026","text":"帮我算一下 123 × 45","intent":"calculate","group_id":"calc_001","source":"human","language":"zh-CN"}
+{"id":"demo_0027","text":"十公里等于多少米","intent":"calculate","group_id":"calc_002","source":"human","language":"zh-CN"}
+{"id":"demo_0028","text":"把 10 千米换算成米","intent":"calculate","group_id":"calc_002","source":"human","language":"zh-CN"}
+{"id":"demo_0029","text":"一千元打八五折是多少钱","intent":"calculate","group_id":"calc_003","source":"human","language":"zh-CN"}
+{"id":"demo_0030","text":"1000 块按 85 折计算结果是多少","intent":"calculate","group_id":"calc_003","source":"human","language":"zh-CN"}
+{"id":"demo_0031","text":"求圆周率乘以半径五的平方","intent":"calculate","group_id":"calc_004","source":"human","language":"zh-CN"}
+{"id":"demo_0032","text":"半径为五的圆面积是多少","intent":"calculate","group_id":"calc_004","source":"human","language":"zh-CN"}
+{"id":"demo_0033","text":"把“你好，很高兴认识你”翻译成英文","intent":"translate","group_id":"translate_001","source":"human","language":"zh-CN"}
+{"id":"demo_0034","text":"“你好，很高兴认识你”用英语怎么说","intent":"translate","group_id":"translate_001","source":"human","language":"zh-CN"}
+{"id":"demo_0035","text":"translate this sentence into Chinese: Have a nice day","intent":"translate","group_id":"translate_002","source":"human","language":"zh-CN"}
+{"id":"demo_0036","text":"把 Have a nice day 翻译为中文","intent":"translate","group_id":"translate_002","source":"human","language":"zh-CN"}
+{"id":"demo_0037","text":"请把这封邮件翻译成日语","intent":"translate","group_id":"translate_003","source":"human","language":"zh-CN"}
+{"id":"demo_0038","text":"将下面的邮件内容转成日文","intent":"translate","group_id":"translate_003","source":"human","language":"zh-CN"}
+{"id":"demo_0039","text":"法语 bonjour 是什么意思","intent":"translate","group_id":"translate_004","source":"human","language":"zh-CN"}
+{"id":"demo_0040","text":"bonjour 翻译成中文是什么","intent":"translate","group_id":"translate_004","source":"human","language":"zh-CN"}
+{"id":"demo_0041","text":"总结下面这篇文章的主要观点","intent":"summarize","group_id":"summary_001","source":"human","language":"zh-CN"}
+{"id":"demo_0042","text":"概括这篇文章讲了什么","intent":"summarize","group_id":"summary_001","source":"human","language":"zh-CN"}
+{"id":"demo_0043","text":"提炼这段会议记录的三个要点","intent":"summarize","group_id":"summary_002","source":"human","language":"zh-CN"}
+{"id":"demo_0044","text":"把会议内容归纳成三条结论","intent":"summarize","group_id":"summary_002","source":"human","language":"zh-CN"}
+{"id":"demo_0045","text":"用一句话概括这份报告","intent":"summarize","group_id":"summary_003","source":"human","language":"zh-CN"}
+{"id":"demo_0046","text":"给这份报告写一个一句话摘要","intent":"summarize","group_id":"summary_003","source":"human","language":"zh-CN"}
+{"id":"demo_0047","text":"帮我总结这段聊天记录","intent":"summarize","group_id":"summary_004","source":"human","language":"zh-CN"}
+{"id":"demo_0048","text":"提取下面聊天内容的核心信息","intent":"summarize","group_id":"summary_004","source":"human","language":"zh-CN"}
+{"id":"demo_0049","text":"把这段话改得更正式一些","intent":"rewrite","group_id":"rewrite_001","source":"human","language":"zh-CN"}
+{"id":"demo_0050","text":"请将下面内容改写成正式表达","intent":"rewrite","group_id":"rewrite_001","source":"human","language":"zh-CN"}
+{"id":"demo_0051","text":"帮我润色一下这封求职邮件","intent":"rewrite","group_id":"rewrite_002","source":"human","language":"zh-CN"}
+{"id":"demo_0052","text":"优化这封求职邮件的措辞","intent":"rewrite","group_id":"rewrite_002","source":"human","language":"zh-CN"}
+{"id":"demo_0053","text":"把这句话写得更简洁","intent":"rewrite","group_id":"rewrite_003","source":"human","language":"zh-CN"}
+{"id":"demo_0054","text":"精简下面这句话但不要改变意思","intent":"rewrite","group_id":"rewrite_003","source":"human","language":"zh-CN"}
+{"id":"demo_0055","text":"检查并修改这段文字的语病","intent":"rewrite","group_id":"rewrite_004","source":"human","language":"zh-CN"}
+{"id":"demo_0056","text":"帮我修正下面文案的语法和表达","intent":"rewrite","group_id":"rewrite_004","source":"human","language":"zh-CN"}
+{"id":"demo_0057","text":"写一个 Python 的快速排序函数","intent":"generate_code","group_id":"codegen_001","source":"human","language":"zh-CN"}
+{"id":"demo_0058","text":"用 Python 实现快速排序","intent":"generate_code","group_id":"codegen_001","source":"human","language":"zh-CN"}
+{"id":"demo_0059","text":"生成一条查询用户表的 SQL","intent":"generate_code","group_id":"codegen_002","source":"human","language":"zh-CN"}
+{"id":"demo_0060","text":"写 SQL 查询 users 表中的所有记录","intent":"generate_code","group_id":"codegen_002","source":"human","language":"zh-CN"}
+{"id":"demo_0061","text":"帮我写一个读取 CSV 文件的脚本","intent":"generate_code","group_id":"codegen_003","source":"human","language":"zh-CN"}
+{"id":"demo_0062","text":"创建一个 Python 脚本来读取 CSV","intent":"generate_code","group_id":"codegen_003","source":"human","language":"zh-CN"}
+{"id":"demo_0063","text":"用 JavaScript 写一个防抖函数","intent":"generate_code","group_id":"codegen_004","source":"human","language":"zh-CN"}
+{"id":"demo_0064","text":"生成 JS debounce 函数","intent":"generate_code","group_id":"codegen_004","source":"human","language":"zh-CN"}
+{"id":"demo_0065","text":"解释一下这段 Python 代码在做什么","intent":"explain_code","group_id":"explain_001","source":"human","language":"zh-CN"}
+{"id":"demo_0066","text":"说明下面 Python 代码的执行逻辑","intent":"explain_code","group_id":"explain_001","source":"human","language":"zh-CN"}
+{"id":"demo_0067","text":"这个 NullPointerException 是什么原因","intent":"explain_code","group_id":"explain_002","source":"human","language":"zh-CN"}
+{"id":"demo_0068","text":"帮我分析为什么会报空指针异常","intent":"explain_code","group_id":"explain_002","source":"human","language":"zh-CN"}
+{"id":"demo_0069","text":"帮我审查这段代码有没有问题","intent":"explain_code","group_id":"explain_003","source":"human","language":"zh-CN"}
+{"id":"demo_0070","text":"检查下面代码中可能存在的 bug","intent":"explain_code","group_id":"explain_003","source":"human","language":"zh-CN"}
+{"id":"demo_0071","text":"这条 SQL 为什么查询得这么慢","intent":"explain_code","group_id":"explain_004","source":"human","language":"zh-CN"}
+{"id":"demo_0072","text":"分析一下这个 SQL 的性能问题","intent":"explain_code","group_id":"explain_004","source":"human","language":"zh-CN"}
+{"id":"demo_0073","text":"你好","intent":"general_chat","group_id":"chat_001","source":"human","language":"zh-CN"}
+{"id":"demo_0074","text":"嗨，你好呀","intent":"general_chat","group_id":"chat_001","source":"human","language":"zh-CN"}
+{"id":"demo_0075","text":"你能做什么","intent":"general_chat","group_id":"chat_002","source":"human","language":"zh-CN"}
+{"id":"demo_0076","text":"介绍一下你的能力","intent":"general_chat","group_id":"chat_002","source":"human","language":"zh-CN"}
+{"id":"demo_0077","text":"谢谢你的帮助","intent":"general_chat","group_id":"chat_003","source":"human","language":"zh-CN"}
+{"id":"demo_0078","text":"多谢你了","intent":"general_chat","group_id":"chat_003","source":"human","language":"zh-CN"}
+{"id":"demo_0079","text":"给我讲个笑话","intent":"general_chat","group_id":"chat_004","source":"human","language":"zh-CN"}
+{"id":"demo_0080","text":"讲一个简短的笑话吧","intent":"general_chat","group_id":"chat_004","source":"human","language":"zh-CN"}
+{"id":"demo_0081","text":"帮我处理一下这个事情","intent":"unknown","group_id":"unknown_001","source":"human","language":"zh-CN"}
+{"id":"demo_0082","text":"这个你帮我弄一下","intent":"unknown","group_id":"unknown_001","source":"human","language":"zh-CN"}
+{"id":"demo_0083","text":"查一下天气然后写一个 Python 游戏","intent":"unknown","group_id":"unknown_002","source":"human","language":"zh-CN"}
+{"id":"demo_0084","text":"先告诉我时间再翻译这篇文章","intent":"unknown","group_id":"unknown_002","source":"human","language":"zh-CN"}
+{"id":"demo_0085","text":"替我登录银行并完成转账","intent":"unknown","group_id":"unknown_003","source":"human","language":"zh-CN"}
+{"id":"demo_0086","text":"帮我直接操作账户把钱转出去","intent":"unknown","group_id":"unknown_003","source":"human","language":"zh-CN"}
+{"id":"demo_0087","text":"打开客厅的灯","intent":"unknown","group_id":"unknown_004","source":"human","language":"zh-CN"}
+{"id":"demo_0088","text":"把空调温度调到二十四度","intent":"unknown","group_id":"unknown_004","source":"human","language":"zh-CN"}
+{"id":"demo_0089","text":"预订明天去北京的机票","intent":"unknown","group_id":"unknown_005","source":"human","language":"zh-CN"}
+{"id":"demo_0090","text":"帮我订一家今晚的酒店","intent":"unknown","group_id":"unknown_005","source":"human","language":"zh-CN"}
+{"id":"demo_0091","text":"随便弄一个就行","intent":"unknown","group_id":"unknown_006","source":"human","language":"zh-CN"}
+{"id":"demo_0092","text":"你看着办吧","intent":"unknown","group_id":"unknown_006","source":"human","language":"zh-CN"}

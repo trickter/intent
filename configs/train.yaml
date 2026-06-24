@@ -1,0 +1,50 @@
+model:
+  id: Qwen/Qwen3.5-0.8B
+  version: qwen35-intent-v1
+  attention: sdpa
+  max_length: 128
+training:
+  seed: 42
+  epochs: 5
+  batch_size: 1
+  gradient_accumulation_steps: 16
+  learning_rate: 0.0002
+  weight_decay: 0.01
+  warmup_ratio: 0.05
+  early_stopping_patience: 2
+  gradient_checkpointing: true
+lora:
+  rank: 8
+  alpha: 16
+  dropout: 0.05
+  target_modules:
+    - q_proj
+    - k_proj
+    - v_proj
+    - o_proj
+    - in_proj_qkv
+    - in_proj_z
+    - in_proj_b
+    - in_proj_a
+    - out_proj
+    - gate_proj
+    - up_proj
+    - down_proj
+  modules_to_save:
+    - score
+split:
+  validation_ratio: 0.15
+  test_ratio: 0.15
+acceptance:
+  macro_f1: 0.85
+  known_intent_recall: 0.75
+  unknown_f1: 0.80
+  qwen_improvement_over_baseline: 0.02
+  p95_latency_seconds: 1.0
+production_data_minimum:
+  train_per_known_intent: 120
+  validation_per_intent: 30
+  test_per_intent: 30
+  unknown_fraction_min: 0.15
+  unknown_fraction_max: 0.20
+
